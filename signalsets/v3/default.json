@@ -37,7 +37,7 @@
   ]},
 { "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "4B06"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
   "signals": [
-    {"id": "MEGANE_ODO", "path": "Trips", "fmt": { "len": 32, "max": 42949672.950000003, "div": 100, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+    {"id": "MEGANE_ODO", "path": "Trips", "fmt": { "len": 32, "max": 42949672.95, "div": 100, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "4B07"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
   "signals": [
@@ -180,7 +180,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2004"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
-    {"id": "MEGANE_ENGINE_TORQUE", "path": "Engine", "fmt": { "len": 16, "max": 1647.96875, "min": -400, "div": 32, "add": -400, "unit": "newtonMeters" }, "name": "Engine torque"}
+    {"id": "MEGANE_ENGINE_TORQUE", "path": "Engine", "fmt": { "len": 16, "max": 1647.9688, "min": -400, "div": 32, "add": -400, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2005"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
@@ -248,7 +248,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "202E"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
-    {"id": "MEGANE_ACCEL_POS", "path": "Movement", "fmt": { "len": 16, "max": 81.91875, "div": 800, "unit": "percent" }, "name": "Accelerator pedal position"}
+    {"id": "MEGANE_ACCEL_POS", "path": "Movement", "fmt": { "len": 16, "max": 81.9188, "div": 800, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2030"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2013, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
@@ -296,11 +296,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "209A"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2013, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
-    {"id": "MEGANE_IDLE_ADAPT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.96875, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Idle adaptive correction"}
+    {"id": "MEGANE_IDLE_ADAPT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Idle adaptive correction"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "210E"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
-    {"id": "MEGANE_ENGINE_ROT_COUNT", "path": "Engine", "fmt": { "len": 32, "max": 4294.967295, "div": 1000000, "unit": "scalar" }, "name": "Engine rotation count"}
+    {"id": "MEGANE_ENGINE_ROT_COUNT", "path": "Engine", "fmt": { "len": 32, "max": 4294.9673, "div": 1000000, "unit": "scalar" }, "name": "Engine rotation count"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2161"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
@@ -324,7 +324,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2246"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
-    {"id": "MEGANE_IDLE_REG_INT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.96875, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Idle regulation integral correction"}
+    {"id": "MEGANE_IDLE_REG_INT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Idle regulation integral correction"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2401"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
@@ -444,15 +444,15 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "FD81"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
-    {"id": "MEGANE_MANIFOLD_P_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.99975, "div": 4096, "unit": "volts" }, "name": "Manifold pressure sensor voltage"}
+    {"id": "MEGANE_MANIFOLD_P_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9998, "div": 4096, "unit": "volts" }, "name": "Manifold pressure sensor voltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "FD83"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
-    {"id": "MEGANE_AIR_INLET_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.99975, "div": 4096, "unit": "volts" }, "name": "Air inlet temperature sensor voltage"}
+    {"id": "MEGANE_AIR_INLET_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9998, "div": 4096, "unit": "volts" }, "name": "Air inlet temperature sensor voltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "FD8B"}, "freq": 1, "filter": { "to": 2023 }, "dbgfilter": { "to": 2010, "years": [2012, 2014, 2015, 2016, 2017], "from": 2020 },
   "signals": [
-    {"id": "MEGANE_COOLANT_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.99975, "div": 4096, "unit": "volts" }, "name": "Coolant temperature sensor voltage"}
+    {"id": "MEGANE_COOLANT_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9998, "div": 4096, "unit": "volts" }, "name": "Coolant temperature sensor voltage"}
   ]}
 ]
 }
